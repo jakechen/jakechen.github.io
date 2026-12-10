@@ -21,8 +21,8 @@ Unlike a traditional blog or a portfolio that showcases finished work, a digital
 ### Opinion
 As an AI professional, most of my learning now happens inside AI conversations—and in practice, I usually have **multiple separate conversations on a topic (multiple `Alpha` notes)** before a consolidated opinion emerges as a `Beta` note.
 
-Also, I hypothesize that structuring `Alpha` notes as **Inquiry → Understanding → Opinion** and preserving them when they converge into a `Beta` note works well because it separates *what the model explained* from *what I actually verified and believe*, without erasing the trail of how I arrived at the conclusion.
+Also, I hypothesize that preserving `Alpha` notes when they converge into a `Beta` note (formatted with [[inquiry-understanding-opinion]]) works well because it keeps the trail of how I arrived at the conclusion without erasing early context.
 
 By showing how learning with AI works day to day—both where the tool accelerates understanding and where it falls short—I hope these distillations will help keep track of what works and what doesn't, for me and for the public.
 
-*(This workflow is itself `Alpha`—as notes mature to `Beta` or `Prod`, the Inquiry/Understanding/Opinion scaffolding can fall away into a tighter concept note.)*
+*(This workflow is itself `Alpha`—see [[inquiry-understanding-opinion]] for the note structure.)*
